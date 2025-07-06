@@ -267,10 +267,10 @@ enhanced-screens-comparison/
 
 After successful installation:
 
-1. **Read the [Usage Guide](Usage.md)** - Learn the basic workflow
-2. **Try the [GUI Interface](Graphical-User-Interface-(GUI).md)** - Explore the visual interface
-3. **Check [Configuration Options](Configuration.md)** - Customize your setup
-4. **Review [Features](Features.md)** - Discover advanced capabilities
+1. **Read the [Usage Guide](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Usage)** - Learn the basic workflow
+2. **Try the [GUI Interface](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Graphical-User-Interface-(GUI))** - Explore the visual interface
+3. **Check [Configuration Options](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Configuration)** - Customize your setup
+4. **Review [Features](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Features)** - Discover advanced capabilities
 
 ## 💡 Tips for Success
 

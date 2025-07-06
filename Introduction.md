@@ -71,10 +71,10 @@ Enhanced Screens Comparison has evolved from a simple screenshot tool to a compr
 ## 🎯 Getting Started
 
 Ready to dive in? Check out:
-- [Installation Guide](Installation.md) - Get the tool running
-- [Features Overview](Features.md) - Explore what's possible
-- [Usage Guide](Usage.md) - Learn the workflow
-- [GUI Guide](Graphical-User-Interface-(GUI).md) - Master the interface
+- [Installation Guide](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Installation) - Get the tool running
+- [Features Overview](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Features) - Explore what's possible
+- [Usage Guide](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Usage) - Learn the workflow
+- [GUI Guide](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Graphical-User-Interface-(GUI)) - Master the interface
 
 ---
 

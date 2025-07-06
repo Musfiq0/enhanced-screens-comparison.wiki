@@ -14,7 +14,7 @@ Enhanced Screens Comparison exists thanks to the contributions of many individua
 ### Community Contributors
 *We welcome and acknowledge all contributors to this project. Contributors are listed here as they make their first contribution.*
 
-**Want to be listed here?** Check out our [Contributing Guide](Contributing.md) to get started!
+**Want to be listed here?** Check out our [Contributing Guide](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Contributing) to get started!
 
 ## 📚 Open Source Libraries
 
@@ -227,4 +227,4 @@ If any acknowledgement information is incorrect:
 *Enhanced Screens Comparison is a community effort. Thank you to everyone who makes it possible!* 🙏
 
 ### Join the Acknowledgements!
-Ready to be part of this list? Check out our [Contributing Guide](Contributing.md) and start making video comparison better for everyone!
+Ready to be part of this list? Check out our [Contributing Guide](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Contributing) and start making video comparison better for everyone!
