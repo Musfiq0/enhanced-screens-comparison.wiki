@@ -9,7 +9,8 @@ Welcome to the official wiki for **Enhanced Screens Comparison**—a versatile t
 - [🚀 Installation](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Installation) - Installation guide for all platforms
 - [📋 Usage](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Usage) - How to use the tool effectively
   - [🖱️ Graphical User Interface (GUI)](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Graphical-User-Interface-(GUI)) - GUI usage guide
-  - [⌨️ Command-Line Interface (CLI)](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Command-Line-Interface-(CLI)) - CLI usage guide
+  - [⌨️ Console Interface](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Console-Interface) - Interactive CLI guide
+  - [🚀 Advanced CLI](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Advanced-CLI) - Professional automation guide
 - [⚙️ Configuration](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Configuration) - Configuration options and settings
 - [👩‍💻 Development](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Development) - Development setup and guidelines
 - [🤝 Contributing](https://github.com/Musfiq0/enhanced-screens-comparison/wiki/Contributing) - How to contribute to the project
